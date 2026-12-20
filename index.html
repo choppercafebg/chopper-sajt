@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chopper Cafe – Bar, restoran, kafe | Sarajevska 54, Beograd</title>
+<meta name="description" content="Chopper Cafe, Sarajevska 54, Beograd. Burgeri, rebarca, krilca, domaće kobasice, doručak, točeno pivo i kokteli. Od 2008. Rezervacije: 011 40 51 400.">
+<meta name="theme-color" content="#141210">
+<meta property="og:title" content="Chopper Cafe – Bar · Restaurant · Cafe">
+<meta property="og:description" content="Dođi, sedi, uživaj, popij nešto, pojedi nešto ukusno. Sarajevska 54, Beograd.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://choppercafe.rs/img/rebarca-mix-1400.webp">
+<meta property="og:url" content="https://choppercafe.rs/">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/rebarca-mix-600.webp" media="(max-width: 700px)">
+<link rel="preload" as="image" href="img/rebarca-mix-1400.webp" media="(min-width: 701px)">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Chopper Cafe",
+  "image": "https://choppercafe.rs/img/rebarca-mix-1400.webp",
+  "url": "https://choppercafe.rs/",
+  "address": {"@type": "PostalAddress", "streetAddress": "Sarajevska 54", "addressLocality": "Beograd", "postalCode": "11000", "addressCountry": "RS"},
+  "telephone": "+381114051400",
+  "servesCuisine": ["Burgeri", "Roštilj", "Američka kuhinja"],
+  "priceRange": "RSD"
+}
+</script>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a href="#top" class="nav-logo" aria-label="Chopper Cafe – početak"><img src="img/logo-chopper.svg" alt="Chopper Cafe" width="120" height="73"></a>
+    <button class="nav-toggle" aria-label="Otvori meni" aria-expanded="false" id="navToggle"><span></span><span></span><span></span></button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#o-nama">O nama</a>
+      <a href="#meni">Meni</a>
+      <a href="#galerija">Galerija</a>
+      <a href="#kontakt">Radno vreme i kontakt</a>
+      <a href="tel:+381114051400" class="nav-cta">Rezervacije</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <picture class="hero-bg">
+      <source media="(max-width: 700px)" srcset="img/rebarca-mix-600.webp">
+            <img src="img/rebarca-mix-1400.webp" alt="Svinjska rebarca i krilca sa krompirićima i onion rings" fetchpriority="high">
+    </picture>
+    <div class="hero-shade"></div>
+    <div class="wrap hero-in">
+      <img class="hero-logo" src="img/logo-chopper.svg" alt="Chopper Cafe" width="420" height="255">
+      <p class="hero-slogan">Sarajevska 54, Beograd · od 2008.</p>
+      <div class="btns">
+        <a class="btn btn-main" href="#meni">Pogledaj meni</a>
+        <a class="btn btn-main" href="https://www.google.com/maps/dir/?api=1&destination=Sarajevska+54,+Beograd" target="_blank" rel="noopener">Kako do nas?</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- O NAMA -->
+  <section id="o-nama" class="sec">
+    <div class="wrap about">
+      <div class="about-txt">
+        <img class="about-badge" src="img/logo-krug.png" alt="Chopper – Bar, Restaurant, Cafe, est. 2008" width="140" height="140" loading="lazy">
+        <h2 class="h2">Bar · Restoran · Kafe</h2>
+        <p>Chopper je od 2008. godine mesto za dobar burger, rebarca sa roštilja i hladno točeno pivo, u Sarajevskoj 54, na par minuta od centra Beograda.</p>
+        <ul class="perks">
+          <li><b>🍔</b>Burgeri od junećeg mesa</li>
+          <li><b>🔥</b>Rebarca i domaće kobasice</li>
+          <li><b>🍺</b>Točeno pivo i kokteli</li>
+          <li><b>☕</b>Doručak i kafa</li>
+        </ul>
+      </div>
+      <div class="about-pics">
+                <img src="img/lokal-ispred-600.webp" srcset="img/lokal-ispred-600.webp 600w, img/lokal-ispred-1400.webp 1024w" sizes="(max-width:900px) 90vw, 45vw" alt="Ulaz u Chopper Cafe sa motorom ispred" loading="lazy" width="1024" height="676">
+        <img src="img/lokal-basta-600.webp" alt="Bašta Chopper Cafea" loading="lazy" width="568" height="768">
+      </div>
+    </div>
+  </section>
+
+  <!-- MENI -->
+  <section id="meni" class="sec sec-alt">
+    <div class="wrap">
+      <h2 class="h2 center">Naš <span>meni</span></h2>
+      <div class="switch" role="tablist" aria-label="Hrana ili piće">
+        <button role="tab" class="sw active" data-meni="hrana" aria-selected="true">🍔 Hrana</button>
+        <button role="tab" class="sw" data-meni="pice" aria-selected="false">🍺 Piće</button>
+      </div>
+    </div>
+    <div class="cats-bar" id="catsBar"><div class="wrap"><div class="cats" id="cats"></div></div></div>
+    <div class="wrap">
+      <div id="menuOut"></div>
+      <p class="note">Cene su izražene u dinarima (RSD) sa uračunatim PDV-om.</p>
+    </div>
+  </section>
+
+  <!-- GALERIJA -->
+  <section id="galerija" class="sec">
+    <div class="wrap">
+      <h2 class="h2 center">Galerija</h2>
+      <div class="gallery" id="gallery"></div>
+    </div>
+  </section>
+
+  <!-- KONTAKT -->
+  <section id="kontakt" class="sec sec-alt">
+    <div class="wrap">
+      <h2 class="h2 center">Radno vreme i <span>kontakt</span></h2>
+      <div class="info">
+        <div class="box">
+          <h3>Radno vreme <span class="open-now" id="openNow"></span></h3>
+          <table class="hours" id="hours"></table>
+        </div>
+        <div class="box contact">
+          <h3>Kontakt</h3>
+          <p><span>📍</span>Sarajevska 54, 11000 Beograd</p>
+          <p><span>📞</span><a href="tel:+381114051400">011 40 51 400</a><small>rezervacije</small></p>
+          <a class="wolt" href="https://wolt.com/sr/srb/belgrade/restaurant/chopper" target="_blank" rel="noopener">
+            <span class="wolt-txt"><b>Poruči dostavu preko Wolt-a</b></span>
+            <span class="wolt-arr">→</span>
+          </a>
+          <div class="social">
+            <a href="https://www.instagram.com/choppercafe/" target="_blank" rel="noopener" aria-label="Chopper Cafe na Instagramu">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+              Instagram
+            </a>
+            <a href="https://www.tiktok.com/@choppercafe" target="_blank" rel="noopener" aria-label="Chopper Cafe na TikToku">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.7a5.7 5.7 0 1 0 4.9 5.7V9.1a7.3 7.3 0 0 0 4.3 1.4V7.4a4.3 4.3 0 0 1-3.2-1.6z"/></svg>
+              TikTok
+            </a>
+          </div>
+        </div>
+        <div class="map">
+          <iframe title="Mapa – Chopper Cafe, Sarajevska 54" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=Sarajevska%2054%2C%20Beograd&z=16&output=embed"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <img src="img/logo-krug.png" alt="Chopper Cafe" width="110" height="67" loading="lazy">
+    <p>Sarajevska 54, Beograd · <a href="tel:+381114051400">011 40 51 400</a></p>
+    <div class="foot-social">
+      <a href="https://www.instagram.com/choppercafe/" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+      </a>
+      <a href="https://www.tiktok.com/@choppercafe" target="_blank" rel="noopener" aria-label="TikTok">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.7a5.7 5.7 0 1 0 4.9 5.7V9.1a7.3 7.3 0 0 0 4.3 1.4V7.4a4.3 4.3 0 0 1-3.2-1.6z"/></svg>
+      </a>
+    </div>
+    <p class="copy">© <span id="yr"></span> Chopper Cafe</p>
+  </div>
+</footer>
+
+<!-- Donja traka na telefonu -->
+<div class="mbar">
+  <a href="tel:+381114051400">📞 Rezerviši sto</a>
+  <a href="https://www.google.com/maps/dir/?api=1&destination=Sarajevska+54,+Beograd" target="_blank" rel="noopener">📍 Mapa</a>
+</div>
+
+<!-- Uvećana slika -->
+<div class="lightbox" id="lightbox" hidden><img alt=""><button aria-label="Zatvori">✕</button></div>
+
+<script src="js/meni.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
